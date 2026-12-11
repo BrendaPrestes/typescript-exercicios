@@ -7,7 +7,7 @@ Exercícios práticos desenvolvidos durante o curso **TypeScript - Zero to Hero*
 - [x] Módulo 02 - Tipos básicos
 - [x] Módulo 03 - Controle de fluxo
 - [x] Módulo 04 - Funções
-- [ ] Módulo 05 - Classes
+- [x] Módulo 05 - Classes
 - [ ] Módulo 06 - Interfaces
 - [ ] Módulo 07 - Tipos avançados
 - [ ] Módulo 08 - Generics
